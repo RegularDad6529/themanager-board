@@ -159,15 +159,15 @@
     "date": "2026-11-29",
     "reviewed": 51,
     "completed": 10,
-    "tracking": 19,
+    "tracking": 20,
     "ms_won": 9,
     "memes_tracked": 16
   },
   "complaints": {
     "date": "2026-11-29",
-    "card_images_posted": 39,
+    "card_images_posted": 41,
     "complaints_seen": 1531,
-    "complainers_recruited": 146,
-    "mentions_handled": 6689
+    "complainers_recruited": 147,
+    "mentions_handled": 6713
   }
 }
