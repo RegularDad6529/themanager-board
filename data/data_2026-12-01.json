@@ -157,7 +157,7 @@
   },
   "do_something": {
     "date": "2026-12-01",
-    "reviewed": 55,
+    "reviewed": 58,
     "completed": 10,
     "tracking": 20,
     "ms_won": 9,
@@ -165,9 +165,9 @@
   },
   "complaints": {
     "date": "2026-12-01",
-    "card_images_posted": 44,
+    "card_images_posted": 41,
     "complaints_seen": 1551,
-    "complainers_recruited": 147,
-    "mentions_handled": 6736
+    "complainers_recruited": 148,
+    "mentions_handled": 6744
   }
 }
