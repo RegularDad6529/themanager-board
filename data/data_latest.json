@@ -1,14 +1,14 @@
 {
   "giphy": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "channel_uploads": "374",
-    "channel_views": "26.8M",
+    "channel_views": "?",
     "local_meme_cards": 354,
     "local_complaint_cards": 20,
     "approval_gifs": 25
   },
   "meme_club": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "active_submissions": 34,
     "unique_voters": 121,
     "recent_chat_participants": 14,
@@ -38,7 +38,7 @@
     ]
   },
   "shill_watch": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "total_shills_caught": 69,
     "by_author": {
       "GarryB1rd": 7,
@@ -138,17 +138,17 @@
     }
   },
   "vetting": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "total_assessments": 50,
     "pitfalls": 207
   },
   "help_desk": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "help_desk_tickets": 2,
     "help_desk_people": 2
   },
   "cron": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "total_jobs": 68,
     "active": 55,
     "paused": 13,
@@ -156,7 +156,7 @@
     "error_names": []
   },
   "do_something": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "reviewed": 58,
     "completed": 10,
     "tracking": 20,
@@ -164,10 +164,10 @@
     "memes_tracked": 16
   },
   "complaints": {
-    "date": "2026-12-01",
-    "card_images_posted": 41,
-    "complaints_seen": 1551,
+    "date": "2026-12-02",
+    "card_images_posted": 44,
+    "complaints_seen": 1559,
     "complainers_recruited": 148,
-    "mentions_handled": 6744
+    "mentions_handled": 6753
   }
 }
