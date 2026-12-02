@@ -1,16 +1,16 @@
 {
   "giphy": {
     "date": "2026-12-02",
-    "channel_uploads": "374",
+    "channel_uploads": "377",
     "channel_views": "?",
-    "local_meme_cards": 354,
+    "local_meme_cards": 357,
     "local_complaint_cards": 20,
     "approval_gifs": 25
   },
   "meme_club": {
     "date": "2026-12-02",
     "active_submissions": 34,
-    "unique_voters": 121,
+    "unique_voters": 122,
     "recent_chat_participants": 14,
     "current_winner": "N/A",
     "current_winner_votes": 0,
@@ -149,15 +149,17 @@
   },
   "cron": {
     "date": "2026-12-02",
-    "total_jobs": 68,
+    "total_jobs": 69,
     "active": 55,
-    "paused": 13,
-    "errors": 0,
-    "error_names": []
+    "paused": 14,
+    "errors": 1,
+    "error_names": [
+      "Daily Mint Request Outreach"
+    ]
   },
   "do_something": {
     "date": "2026-12-02",
-    "reviewed": 58,
+    "reviewed": 60,
     "completed": 10,
     "tracking": 20,
     "ms_won": 9,
@@ -165,9 +167,9 @@
   },
   "complaints": {
     "date": "2026-12-02",
-    "card_images_posted": 44,
-    "complaints_seen": 1559,
+    "card_images_posted": 43,
+    "complaints_seen": 1574,
     "complainers_recruited": 148,
-    "mentions_handled": 6753
+    "mentions_handled": 6761
   }
 }
