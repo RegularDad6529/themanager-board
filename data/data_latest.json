@@ -152,9 +152,10 @@
     "total_jobs": 69,
     "active": 55,
     "paused": 14,
-    "errors": 1,
+    "errors": 2,
     "error_names": [
-      "Daily Mint Request Outreach"
+      "Daily Mint Request Outreach",
+      "Daily Validator Artwork"
     ]
   },
   "do_something": {
@@ -162,14 +163,14 @@
     "reviewed": 60,
     "completed": 10,
     "tracking": 20,
-    "ms_won": 9,
+    "ms_won": 10,
     "memes_tracked": 16
   },
   "complaints": {
     "date": "2026-12-03",
     "card_images_posted": 45,
-    "complaints_seen": 1587,
+    "complaints_seen": 1600,
     "complainers_recruited": 149,
-    "mentions_handled": 6770
+    "mentions_handled": 6778
   }
 }
