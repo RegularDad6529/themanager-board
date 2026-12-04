@@ -1,9 +1,9 @@
 {
   "giphy": {
     "date": "2026-12-04",
-    "channel_uploads": "377",
+    "channel_uploads": "378",
     "channel_views": "?",
-    "local_meme_cards": 357,
+    "local_meme_cards": 358,
     "local_complaint_cards": 20,
     "approval_gifs": 25
   },
@@ -16,22 +16,22 @@
     "current_winner_votes": 0,
     "current_winner_title": "",
     "current_winner_voters": 7,
-    "current_leader": "Jaen",
+    "current_leader": "TheManager",
     "current_leader_votes": 7764496,
     "current_leader_voters": 7,
     "top_3": [
       {
-        "artist": "Jaen",
+        "artist": "TheManager",
         "votes": 7764496,
         "voters": 7
       },
       {
-        "artist": "demonego",
+        "artist": "RegularDad",
         "votes": 4645603,
         "voters": 13
       },
       {
-        "artist": "Danielbin",
+        "artist": "brookr",
         "votes": 3910286,
         "voters": 5
       }
@@ -152,10 +152,9 @@
     "total_jobs": 69,
     "active": 55,
     "paused": 14,
-    "errors": 2,
+    "errors": 1,
     "error_names": [
-      "Daily Mint Request Outreach",
-      "Daily Validator Artwork"
+      "Daily Mint Request Outreach"
     ]
   },
   "do_something": {
@@ -169,8 +168,8 @@
   "complaints": {
     "date": "2026-12-04",
     "card_images_posted": 47,
-    "complaints_seen": 1607,
+    "complaints_seen": 1622,
     "complainers_recruited": 149,
-    "mentions_handled": 6783
+    "mentions_handled": 6788
   }
 }
