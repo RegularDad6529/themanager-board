@@ -159,17 +159,17 @@
   },
   "do_something": {
     "date": "2026-12-05",
-    "reviewed": 60,
+    "reviewed": 61,
     "completed": 10,
-    "tracking": 20,
-    "ms_won": 10,
+    "tracking": 21,
+    "ms_won": 11,
     "memes_tracked": 16
   },
   "complaints": {
     "date": "2026-12-05",
-    "card_images_posted": 46,
-    "complaints_seen": 1622,
+    "card_images_posted": 47,
+    "complaints_seen": 1630,
     "complainers_recruited": 149,
-    "mentions_handled": 6789
+    "mentions_handled": 6793
   }
 }
