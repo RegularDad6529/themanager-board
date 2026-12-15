@@ -152,24 +152,26 @@
     "total_jobs": 72,
     "active": 56,
     "paused": 16,
-    "errors": 1,
+    "errors": 3,
     "error_names": [
-      "Daily Mint Request Outreach"
+      "Daily Mint Request Outreach",
+      "Shillandia new drops scanner",
+      "Daily Validator Artwork"
     ]
   },
   "do_something": {
     "date": "2026-12-15",
-    "reviewed": 65,
+    "reviewed": 68,
     "completed": 10,
-    "tracking": 24,
+    "tracking": 25,
     "ms_won": 1,
     "memes_tracked": 16
   },
   "complaints": {
     "date": "2026-12-15",
-    "card_images_posted": 48,
-    "complaints_seen": 1757,
+    "card_images_posted": 46,
+    "complaints_seen": 1764,
     "complainers_recruited": 156,
-    "mentions_handled": 6958
+    "mentions_handled": 6968
   }
 }
