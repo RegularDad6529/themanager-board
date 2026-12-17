@@ -11,27 +11,27 @@
     "date": "2026-12-17",
     "active_submissions": 34,
     "unique_voters": 123,
-    "recent_chat_participants": 12,
+    "recent_chat_participants": 11,
     "current_winner": "N/A",
     "current_winner_votes": 0,
     "current_winner_title": "",
     "current_winner_voters": 7,
-    "current_leader": "TheManager",
+    "current_leader": "Jaen",
     "current_leader_votes": 7764496,
     "current_leader_voters": 7,
     "top_3": [
       {
-        "artist": "TheManager",
+        "artist": "Jaen",
         "votes": 7764496,
         "voters": 7
       },
       {
-        "artist": "RegularDad",
+        "artist": "demonego",
         "votes": 4645603,
         "voters": 13
       },
       {
-        "artist": "brookr",
+        "artist": "Danielbin",
         "votes": 3910286,
         "voters": 5
       }
@@ -140,7 +140,7 @@
   "vetting": {
     "date": "2026-12-17",
     "total_assessments": 50,
-    "pitfalls": 207
+    "pitfalls": 209
   },
   "help_desk": {
     "date": "2026-12-17",
@@ -159,7 +159,7 @@
   },
   "do_something": {
     "date": "2026-12-17",
-    "reviewed": 69,
+    "reviewed": 70,
     "completed": 10,
     "tracking": 25,
     "ms_won": 1,
@@ -167,9 +167,9 @@
   },
   "complaints": {
     "date": "2026-12-17",
-    "card_images_posted": 43,
+    "card_images_posted": 45,
     "complaints_seen": 1771,
-    "complainers_recruited": 156,
-    "mentions_handled": 6989
+    "complainers_recruited": 157,
+    "mentions_handled": 6997
   }
 }
