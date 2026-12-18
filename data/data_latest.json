@@ -1,9 +1,9 @@
 {
   "giphy": {
     "date": "2026-12-18",
-    "channel_uploads": "381",
+    "channel_uploads": "382",
     "channel_views": "?",
-    "local_meme_cards": 361,
+    "local_meme_cards": 362,
     "local_complaint_cards": 20,
     "approval_gifs": 25
   },
@@ -168,8 +168,8 @@
   "complaints": {
     "date": "2026-12-18",
     "card_images_posted": 48,
-    "complaints_seen": 1784,
-    "complainers_recruited": 157,
-    "mentions_handled": 7010
+    "complaints_seen": 1798,
+    "complainers_recruited": 158,
+    "mentions_handled": 7018
   }
 }
