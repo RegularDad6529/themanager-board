@@ -152,24 +152,25 @@
     "total_jobs": 72,
     "active": 56,
     "paused": 16,
-    "errors": 1,
+    "errors": 2,
     "error_names": [
-      "Daily Mint Request Outreach"
+      "Daily Mint Request Outreach",
+      "Season 17 Mintooorr Rep Check"
     ]
   },
   "do_something": {
     "date": "2026-12-19",
-    "reviewed": 70,
+    "reviewed": 71,
     "completed": 10,
     "tracking": 25,
-    "ms_won": 1,
+    "ms_won": 2,
     "memes_tracked": 16
   },
   "complaints": {
     "date": "2026-12-19",
-    "card_images_posted": 49,
+    "card_images_posted": 47,
     "complaints_seen": 1798,
-    "complainers_recruited": 158,
-    "mentions_handled": 7023
+    "complainers_recruited": 159,
+    "mentions_handled": 7030
   }
 }
