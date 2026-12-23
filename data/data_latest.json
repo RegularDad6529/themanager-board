@@ -1,16 +1,16 @@
 {
   "giphy": {
     "date": "2026-12-23",
-    "channel_uploads": "382",
+    "channel_uploads": "385",
     "channel_views": "?",
-    "local_meme_cards": 362,
+    "local_meme_cards": 365,
     "local_complaint_cards": 20,
     "approval_gifs": 25
   },
   "meme_club": {
     "date": "2026-12-23",
     "active_submissions": 34,
-    "unique_voters": 123,
+    "unique_voters": 124,
     "recent_chat_participants": 11,
     "current_winner": "N/A",
     "current_winner_votes": 0,
@@ -27,8 +27,8 @@
       },
       {
         "artist": "fatesensation",
-        "votes": 5677760,
-        "voters": 9
+        "votes": 5827760,
+        "voters": 10
       },
       {
         "artist": "demonego",
@@ -160,7 +160,7 @@
   },
   "do_something": {
     "date": "2026-12-23",
-    "reviewed": 75,
+    "reviewed": 76,
     "completed": 10,
     "tracking": 26,
     "ms_won": 2,
@@ -171,6 +171,6 @@
     "card_images_posted": 47,
     "complaints_seen": 1817,
     "complainers_recruited": 159,
-    "mentions_handled": 7090
+    "mentions_handled": 7105
   }
 }
