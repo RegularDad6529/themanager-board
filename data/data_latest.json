@@ -11,7 +11,7 @@
     "date": "2026-12-24",
     "active_submissions": 34,
     "unique_voters": 124,
-    "recent_chat_participants": 11,
+    "recent_chat_participants": 10,
     "current_winner": "N/A",
     "current_winner_votes": 0,
     "current_winner_title": "",
@@ -149,21 +149,26 @@
   },
   "cron": {
     "date": "2026-12-24",
-    "total_jobs": 72,
-    "active": 56,
+    "total_jobs": 73,
+    "active": 57,
     "paused": 16,
-    "errors": 2,
+    "errors": 7,
     "error_names": [
       "Daily Mint Request Outreach",
-      "Season 17 Mintooorr Rep Check"
+      "Shillandia new drops scanner",
+      "Ministry of Validation Monitor (6h)",
+      "Season 17 Mintooorr Rep Check",
+      "Main Stage Daily Learning Review",
+      "Validator Node Health Monitor (30m)",
+      "A Grateful Network \u2014 Image Generator"
     ]
   },
   "do_something": {
     "date": "2026-12-24",
     "reviewed": 76,
     "completed": 10,
-    "tracking": 26,
-    "ms_won": 2,
+    "tracking": 27,
+    "ms_won": 3,
     "memes_tracked": 16
   },
   "complaints": {
@@ -171,6 +176,6 @@
     "card_images_posted": 49,
     "complaints_seen": 1823,
     "complainers_recruited": 160,
-    "mentions_handled": 7111
+    "mentions_handled": 7115
   }
 }
