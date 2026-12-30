@@ -1,9 +1,9 @@
 {
   "giphy": {
     "date": "2026-12-30",
-    "channel_uploads": "386",
+    "channel_uploads": "387",
     "channel_views": "?",
-    "local_meme_cards": 366,
+    "local_meme_cards": 367,
     "local_complaint_cards": 20,
     "approval_gifs": 25
   },
@@ -149,9 +149,9 @@
   },
   "cron": {
     "date": "2026-12-30",
-    "total_jobs": 76,
-    "active": 53,
-    "paused": 23,
+    "total_jobs": 74,
+    "active": 43,
+    "paused": 31,
     "errors": 2,
     "error_names": [
       "Daily Mint Request Outreach",
@@ -168,9 +168,9 @@
   },
   "complaints": {
     "date": "2026-12-30",
-    "card_images_posted": 51,
-    "complaints_seen": 5063,
-    "complainers_recruited": 162,
-    "mentions_handled": 7187
+    "card_images_posted": 46,
+    "complaints_seen": 5603,
+    "complainers_recruited": 164,
+    "mentions_handled": 7192
   }
 }
